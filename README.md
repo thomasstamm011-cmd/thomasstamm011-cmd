@@ -21,3 +21,7 @@ Most of my repositories are private.
 - **Valoria**: a game server project. Custom plugins in Java, and Python scripts that generate 3D boss models and textures.
 - **BLUD DEVS**: a duel game prototype in Luau. The levels are built by scripts and checked automatically.
 - **CTF**: crypto, stego, reverse and web challenges on training targets.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/thomas-stamm-48a03340b/)
