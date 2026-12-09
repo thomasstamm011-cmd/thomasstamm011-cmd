@@ -1,4 +1,4 @@
-<img src="assets/header-v5.svg" alt="Thomas, developer" width="100%">
+<img src="assets/header-v6.svg" alt="Thomas, developer" width="100%">
 
 ## About
 
