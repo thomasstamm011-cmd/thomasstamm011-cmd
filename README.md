@@ -24,4 +24,4 @@ Most of my repositories are private.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-stamm-48a03340b/) [![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://x.com/Thomas12324556) [![Discord](https://img.shields.io/badge/Discord-000?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1066693556913311784)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-stamm-48a03340b/) [![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://x.com/Thomas12324556) [![Discord](https://img.shields.io/badge/Discord-000?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1066693556913311784) [![Email](https://img.shields.io/badge/Email-000?style=flat-square&logo=gmail&logoColor=white)](mailto:thomas.stamm011@gmail.com)
