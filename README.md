@@ -17,7 +17,7 @@ Cybersecurity student in France. I build web apps and small backends, and I make
 Most of my repositories are private.
 
 - **Planning OG**: a web app (PWA) to compare friends' schedules and plan outings. React, TypeScript, Supabase.
-- **DataDex**: a Rick and Morty encyclopedia in Go and plain HTML/CSS, with no JavaScript. Search, filters and pagination are done on the server.
-- **Pokémon battles on LAN**: two players, turn-based, Node.js.
+- **Websites for local shops**: I'm building simple, fast websites for small independent shops in my town. HTML, CSS and a bit of JavaScript.
+- **Valoria**: a game server project. Custom plugins in Java, and Python scripts that generate 3D boss models and textures.
 - **BLUD DEVS**: a duel game prototype in Luau. The levels are built by scripts and checked automatically.
 - **CTF**: crypto, stego, reverse and web challenges on training targets.
